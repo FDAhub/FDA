@@ -1,143 +1,134 @@
-# FDA Official Website Plan
+# Frest Digital Academy Official Website Plan
 
 ## Vision and Objectives
-- Present the Food and Drug Administration (FDA) as a transparent, science-driven public health authority.
-- Provide clear pathways for consumers, industry, and healthcare professionals to find regulatory guidance, safety information, and news.
-- Support rapid communication during public health emergencies.
-- Enable accessibility, multilingual support, and compliance with Section 508 standards.
+- Present Frest Digital Academy (FDA) as a premier digital school delivering flexible, high-impact learning.
+- Provide clear pathways for prospective students, parents, educators, and partners to understand programmes, admissions, and support services.
+- Support blended and fully online learning experiences with robust student and faculty tools.
+- Ensure accessibility, multilingual support, and compliance with global data privacy standards.
 
 ## Primary Audiences
-1. **Consumers** seeking product safety alerts, recalls, and guidance on food and medical product use.
-2. **Healthcare professionals** requiring regulatory updates, approvals, and clinical guidance.
-3. **Industry stakeholders** needing submission processes, compliance resources, and inspection data.
-4. **Researchers and media** looking for data sets, publications, and official statements.
+1. **Prospective students** exploring digital programmes, bootcamps, certifications, and career outcomes.
+2. **Parents and guardians** evaluating academic quality, support structures, and tuition options.
+3. **Current learners** requiring easy access to learning platforms, schedules, resources, and support.
+4. **Educators and staff** managing courses, professional development, and institutional communications.
+5. **Industry partners** interested in talent pipelines, corporate training, and collaboration opportunities.
 
 ## Information Architecture
 ### Top-Level Navigation
-1. **About FDA**
-   - Mission & Leadership
-   - Organizational Structure
-   - Strategic Priorities
-   - Advisory Committees
-   - Careers & Internships
+1. **Home**
+   - Hero with value proposition, success statistics, and call-to-action buttons (Apply, Book a Call, Explore Courses).
+   - Featured programmes, testimonials, and employer logos.
+   - Snapshot of virtual campus life and upcoming intakes.
 
-2. **Food**
-   - Food Safety & Recalls
-   - Nutrition & Labeling Guidance
-   - Inspections & Compliance
-   - Innovation & Modernization Initiatives
-   - Resources for Consumers & Industry
+2. **About Frest**
+   - Mission, vision, and values.
+   - Leadership profiles and advisory board.
+   - Accreditation, recognitions, and impact reports.
+   - Careers at Frest Digital Academy.
 
-3. **Drugs**
-   - Drug Approvals & Databases
-   - Safety Communications & Recalls
-   - Clinical Trials & Research Guidance
-   - Manufacturing & Quality Compliance
-   - Resources for Patients & Providers
+3. **Academics**
+   - Programmes by level (Foundation, Diploma, Bootcamp, Short Courses).
+   - Programme detail pages with curriculum outlines, outcomes, faculty profiles, and FAQs.
+   - Learning pathways for career tracks (e.g., Software Engineering, Digital Marketing, Data Science).
+   - Academic policies and assessment methodologies.
 
-4. **Medical Devices**
-   - Approvals, Clearances, and Databases
-   - Safety Communications & Recalls
-   - Digital Health & Innovation Programs
-   - Standards & Compliance Guidance
-   - Resources for Patients & Industry
+4. **Admissions**
+   - Application process, requirements, and deadlines.
+   - Tuition, financial aid, scholarships, and payment plans.
+   - International student guidance and visa support information.
+   - Virtual campus tour and counsellor booking form.
 
-5. **Vaccines, Blood & Biologics**
-   - Approvals & Authorizations
-   - Safety Monitoring (VAERS, etc.)
-   - Manufacturing & Distribution Guidance
-   - Research & Development Updates
-   - Resources for Healthcare Professionals
+5. **Learning Experience**
+   - Overview of digital campus, LMS features, mentorship, and student support.
+   - Technology requirements and onboarding resources.
+   - Internship placement services and career coaching.
+   - Alumni network stories and employer partnerships.
 
-6. **News & Events**
-   - Press Releases
-   - Public Health Advisories
-   - Upcoming Meetings & Workshops
-   - Speeches & Congressional Testimonies
-   - Multimedia (podcasts, webinars, videos)
+6. **Student Life**
+   - Clubs, communities, and peer learning groups.
+   - Events calendar, webinars, and hackathons.
+   - Wellness resources and counselling services.
+   - Volunteer and leadership opportunities.
 
-7. **Data & Research**
-   - Open Data Portal
-   - Research Programs & Collaborations
-   - Scientific Publications & Reports
-   - Funding Opportunities & Grants
-   - Innovation Challenges & Partnerships
+7. **Resources**
+   - Knowledge base articles, guides, and e-books.
+   - Blog posts, podcasts, and success stories.
+   - Support centre with chat, email, and helpdesk ticketing.
+   - Downloads (brochures, programme guides, academic calendar).
 
-8. **Regulatory Guidance**
-   - Submissions & Forms
-   - Compliance & Enforcement
-   - Policy & Rulemaking Dockets
-   - International Collaborations
-   - Small Business Assistance Center
+8. **News & Insights**
+   - Press releases, media coverage, and newsletters.
+   - Research publications and industry reports.
+   - Thought leadership from faculty and partners.
 
-9. **Emergency Response**
-   - Current Public Health Emergencies
-   - Emergency Use Authorizations
-   - Supply Chain Updates
-   - Consumer & Provider Resources
-   - Preparedness & Response Plans
+9. **Partner With Us**
+   - Corporate training solutions.
+   - Talent placement and internship collaborations.
+   - Sponsorship and philanthropic opportunities.
 
 10. **Contact & Help**
-    - Hotlines & Email Contacts
-    - Media Inquiries
-    - Field Offices & Laboratories
-    - Frequently Asked Questions
-    - Feedback & Accessibility Support
+    - Enquiry forms segmented by audience (students, parents, partners, media).
+    - Contact directory for admissions, finance, and student support.
+    - Campus locations (physical hubs) and operating hours.
+    - Frequently Asked Questions and accessibility resources.
 
 ### Secondary Navigation & Footer
-- Quick Links: Recalls, Drug Shortages, Careers, FOIA, Contact, Accessibility, Privacy Policy.
-- Social Media: X, Facebook, LinkedIn, YouTube, RSS feeds.
-- Language toggle for multilingual access (English, Spanish, others).
+- Quick Links: Apply Now, Student Portal, Virtual Tour, Academic Calendar, Tuition & Aid, Careers, Privacy Policy.
+- Social Media: LinkedIn, Facebook, Instagram, YouTube, TikTok, WhatsApp.
+- Language toggle for English plus local/regional languages (e.g., isiZulu, Afrikaans, French).
+- Accreditation badges, partner logos, and newsletter subscription.
 
 ## Key Features & Modules
-- **Personalized dashboards** for Industry and Healthcare Professionals allowing saved resources and alerts.
-- **Search Experience** with filters by product type, approval status, date, and audience.
-- **Recalls & Safety Alerts hub** with real-time updates, filtering, and subscription options (email, SMS, API).
-- **Data visualizations** for approvals, inspections, and enforcement trends.
-- **Chatbot/Virtual assistant** to guide users to regulatory resources and FAQs.
-- **Public comment submission portal** integrated with Regulations.gov APIs.
-- **Emergency banners** for urgent alerts, with geotargeting for region-specific information.
+- **Personalised student dashboards** integrated with the LMS, showing schedules, assignments, and progress analytics.
+- **Programme discovery wizard** allowing users to filter by discipline, duration, delivery mode, and start date.
+- **Admissions portal** for application submission, document upload, status tracking, and counsellor messaging.
+- **Virtual campus tour** with interactive media, webinars, and recorded info sessions.
+- **Career services hub** featuring employer directory, internship postings, CV workshops, and alumni outcomes.
+- **Parent/guardian access** for monitoring learner progress and engaging with support teams.
+- **Integrated support centre** with live chat, knowledge base, ticketing, and chatbot assistance.
+- **Event management system** for webinars, open days, and masterclasses with registration and reminders.
 
 ## Content Strategy
-- Plain-language summaries for consumers with links to detailed regulatory documents.
-- Regular feature articles spotlighting innovation, safety success stories, and expert interviews.
-- Weekly digest newsletters for different audiences (consumers, healthcare, industry).
-- Multimedia storytelling through videos, podcasts, and infographics.
-- Archive policy for older content with clear versioning and document histories.
+- Tone: supportive, future-ready, and inclusive, highlighting success stories and tangible outcomes.
+- Programme pages include learning outcomes, skills gained, certifications, and career pathways.
+- Editorial calendar featuring weekly blog posts, monthly webinars, and quarterly impact reports.
+- Student-generated content showcasing projects, hackathons, and community initiatives.
+- Resource library updated with guides for digital learning readiness and career advancement.
+- Multilingual content prioritising regional audiences and international expansion.
 
 ## Accessibility & Compliance
-- WCAG 2.1 AA compliance across all components.
-- High-contrast mode, adjustable text sizing, and screen reader optimization.
-- Captioning/transcripts for audio and video content.
-- Plain language translations and multilingual support.
-- Privacy, security, and data governance policies displayed prominently.
+- WCAG 2.1 AA compliance across all user journeys and components.
+- High-contrast mode, adjustable text sizing, screen-reader-friendly structure, and keyboard navigation.
+- Captioning/transcripts for live and recorded sessions; sign-language support for flagship events.
+- GDPR/POPIA-aligned data privacy notices, consent management, and secure data storage.
+- Regular security testing, secure authentication, and data encryption for portals.
 
 ## Technology Stack Recommendations
-- **Frontend:** React with Next.js for server-side rendering and enhanced SEO.
-- **Backend:** Headless CMS (e.g., Drupal or Strapi) integrated with FDA data systems.
-- **APIs:** REST/GraphQL endpoints for recalls, approvals, and enforcement data; integration with existing FDA datasets.
-- **Search:** Enterprise search solution (ElasticSearch or Azure Cognitive Search) with natural language processing.
-- **Infrastructure:** Cloud-hosted (e.g., AWS GovCloud or Azure Government) with CDN support and robust disaster recovery.
-- **Analytics:** Privacy-compliant analytics (e.g., GA4 with IP anonymization, Matomo) and internal dashboards.
+- **Frontend:** Next.js or Remix with TypeScript for performant, SEO-friendly pages.
+- **Backend/CMS:** Headless CMS (e.g., Strapi, Contentful) integrated with LMS (e.g., Moodle, Canvas, or custom platform).
+- **Student Information & LMS Integration:** Secure APIs connecting CRM (e.g., HubSpot, Salesforce) with learning tools and communication platforms (Slack, Microsoft Teams).
+- **Search:** Algolia or ElasticSearch for lightning-fast programme and resource discovery.
+- **Infrastructure:** Cloud deployment on AWS, Azure, or Google Cloud with CDN, auto-scaling, and regional data residency compliance.
+- **Analytics:** Privacy-first analytics (Matomo, Plausible) plus data warehouse dashboards for enrolment and learning analytics.
 
 ## Governance & Maintenance
-- Cross-functional digital team including content strategists, regulatory experts, UX designers, developers, and data analysts.
-- Editorial calendar with approval workflows and version control.
-- Regular security audits, accessibility testing, and performance monitoring.
-- Continuous user feedback mechanisms (surveys, usability testing) and iterative improvements.
+- Cross-functional digital team including marketing strategists, admissions specialists, instructional designers, developers, and data analysts.
+- Agile operating model with two-week sprints covering content updates, feature enhancements, and QA.
+- Editorial governance with approval workflows, version control, and quality review checklists.
+- Quarterly accessibility and performance audits; annual security penetration testing.
+- Continuous feedback loops (NPS, in-platform surveys, usability testing) feeding into roadmap prioritisation.
 
 ## Launch Roadmap
-1. **Discovery (0-2 months):** stakeholder workshops, audience research, content audit, legacy system assessment.
-2. **Design (2-5 months):** information architecture, wireframes, visual design system, accessibility prototyping.
-3. **Development (4-10 months):** CMS setup, API integrations, component development, testing (unit, integration, accessibility, security).
-4. **Content Migration (8-11 months):** content rewriting, localization, metadata tagging, quality assurance.
-5. **Training & Readiness (10-11 months):** staff training, playbooks, emergency communication drills.
-6. **Launch & Optimization (12 months+):** phased rollout, performance monitoring, post-launch enhancements.
+1. **Discovery (0-2 months):** stakeholder interviews, competitor benchmarking, audience personas, tech stack assessment.
+2. **Experience Design (2-5 months):** sitemap, user flows, wireframes, visual design system, accessibility prototypes.
+3. **Development & Integration (4-9 months):** CMS configuration, LMS/CRM integrations, component development, automated testing.
+4. **Content Production (6-9 months):** copywriting, multimedia creation, translation, SEO optimisation, proofing.
+5. **User Acceptance & Training (8-10 months):** pilot testing with students and staff, documentation, support playbooks.
+6. **Launch & Optimisation (10+ months):** phased release, performance monitoring, A/B tests, ongoing enhancement backlog.
 
 ## Success Metrics
-- Reduced time-to-find critical information (task completion studies).
-- Increased subscriptions to alerts and newsletters.
-- Improved accessibility compliance scores and reduced accessibility-related support tickets.
-- Higher engagement with data tools and regulatory resources.
-- Positive stakeholder feedback and external audits confirming transparency and trust.
-
+- Increase in qualified applications and enrolment conversion rates.
+- Higher student engagement scores within the digital campus (time on platform, module completion).
+- Reduced support response times and improved satisfaction scores.
+- Growth in corporate partnerships, internship placements, and alumni engagement.
+- Improved website accessibility scores and SEO visibility for priority programmes.
